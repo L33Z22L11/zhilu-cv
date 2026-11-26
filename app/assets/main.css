@@ -16,7 +16,7 @@
 	font-variant-alternates: styleset(open-digits, disambiguation, round-quotes-and-commas);
 
 	@media screen {
-		// 210mm - 2 * 10mm - 2 * ((print:p2 - p6) / 4)rem
+		/* 210mm - 2 * 10mm - 2 * ((print:p2 - p6) / 4)rem */
 		max-width: calc(19cm + 2rem);
 		margin: 1em auto;
 		background-color: #0055FF08;
@@ -33,7 +33,6 @@ p, li {
 }
 
 code, pre {
-	/* stylelint-disable-next-line font-family-name-quotes */
 	font-family: "JetBrains Mono", "Cascadia Code", "monospace", "Noto Sans Mono", Consolas, monospace;
 }
 
@@ -45,7 +44,7 @@ li {
 	margin: 0.25em 0;
 }
 
-// Iconify 图标复用了此类
+/* Iconify 图标复用了此类 */
 :where(.iconify) {
 	display: inline-block;
 	flex-shrink: 0;

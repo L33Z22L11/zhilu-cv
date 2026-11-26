@@ -9,7 +9,7 @@
 ```sh
 cv.zhilu.cyou
 ├── assets              # 静态资源
-│   └── main.scss       # 全局样式文件 (Sass)
+│   └── main.css        # 全局样式文件
 ├── components          # Vue组件
 │   ├── InfoLi.vue      # 列表项组件
 │   ├── InfoLink.vue    # 链接组件
@@ -26,7 +26,7 @@ cv.zhilu.cyou
 ## 技术栈
 
 - 框架: [Nuxt 4](https://nuxt.com) (Vue 3)
-- 样式: [SCSS](https://sass-lang.com/) + [UnoCSS](https://unocss.dev/)
+- 样式: [Lightning CSS](https://lightningcss.dev/) + [UnoCSS](https://unocss.dev/)
 - 图标: [Iconify](https://iconify.design/) + [Nuxt Icon](https://nuxt.com/modules/icon)
 
 ## 开发指南

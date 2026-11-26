@@ -1,24 +1,29 @@
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  oxc-resolver: true
+  rolldown: true
+  sharp: true
+  unrs-resolver: true
+  vue-demi: true
+
 catalogs:
   framework:
-    nuxt: ^4.4.2
-    sass-embedded: ^1.99.0
-    vue: ^3.5.32
-    vue-router: ^5.0.4
+    lightningcss: ^1.33.0
+    nuxt: ^4.7.0
+    vue: ^3.5.46
+    vue-router: ^5.5.1
   quality:
-    '@antfu/eslint-config': ^8.1.1
-    '@zinkawaii/stylelint-config': ^0.4.0
-    eslint: ^10.2.0
-    stylelint: ^17.6.0
+    '@antfu/eslint-config': ^10.0.0
+    '@zinkawaii/eslint-config-css': ^0.5.4
+    eslint: ^10.15.0
   ui:
-    '@iconify-json/logos': ^1.2.11
+    '@iconify-json/logos': ^1.2.21
     '@iconify-json/ri': ^1.2.10
-    '@nuxt/icon': ^2.2.1
-    '@unocss/nuxt': ^66.6.8
+    '@nuxt/icon': ^2.6.3
+    '@unocss/nuxt': ^66.13.0
+    unocss: ^66.13.0
 
 engineStrict: true
-
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - esbuild
 
 shamefullyHoist: true

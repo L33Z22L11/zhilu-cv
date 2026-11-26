@@ -1,4 +1,5 @@
 import process from 'node:process'
+import { Features } from 'lightningcss'
 
 export default defineNuxtConfig({
 	app: {
@@ -8,7 +9,12 @@ export default defineNuxtConfig({
 			},
 			link: [
 				// "InterVariable", "Inter", "InterDisplay"
-				{ rel: 'stylesheet', href: 'https://rsms.me/inter/inter.css', media: 'print', onload: 'this.media="all"' },
+				{
+					rel: 'stylesheet',
+					href: 'https://rsms.me/inter/inter.css',
+					media: 'print',
+					onload: 'this.media="all"',
+				},
 			],
 		},
 		rootAttrs: {
@@ -16,9 +22,7 @@ export default defineNuxtConfig({
 		},
 	},
 
-	css: [
-		'~/assets/main.scss',
-	],
+	css: ['~/assets/main.css'],
 
 	compatibilityDate: '2025-03-11',
 
@@ -44,6 +48,12 @@ export default defineNuxtConfig({
 	},
 
 	vite: {
+		css: {
+			transformer: 'lightningcss',
+			lightningcss: {
+				include: Features.Nesting,
+			},
+		},
 		optimizeDeps: {
 			include: [
 				'@vue/devtools-core',
